@@ -43,6 +43,11 @@ public:
         m_main_process = m_kernel->CreateProcess("MainApplication");
         m_main_thread = m_main_process->CreateThread(m_loader->GetEntryPoint());
 
+        if (!m_main_thread) {
+            std::cerr << "Failed to create main thread." << std::endl;
+            return false;
+        }
+
         return true;
     }
 
