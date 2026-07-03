@@ -38,6 +38,12 @@ void VulkanBackend::ProcessCommandList(const std::vector<uint32_t>& commands) {
 
     if (commands.empty()) return;
 
+    // SECURITY: Limit command list size to prevent Guest-to-Host DoS via resource exhaustion or excessive processing time.
+    if (commands.size() > 65536) {
+        std::cerr << "[Video] Security limit reached: Command list size exceeds maximum allowed (65536)." << std::endl;
+        return;
+    }
+
     std::cout << "[Video] Processing Maxwell3D command list of size " << commands.size() << std::endl;
 }
 
