@@ -1,9 +1,10 @@
 #include "kernel/horizon.hpp"
 #include <iostream>
+#include <stdexcept>
 
 namespace Kernel {
 
-Horizon::Horizon() = default;
+Horizon::Horizon() : m_active_processes(std::make_shared<std::atomic<uint64_t>>(0)) {}
 Horizon::~Horizon() = default;
 
 void Horizon::Initialize() {
@@ -11,7 +12,28 @@ void Horizon::Initialize() {
 }
 
 std::shared_ptr<KProcess> Horizon::CreateProcess(const std::string& name) {
-    auto process = std::make_shared<KProcess>(m_next_process_id++, name);
+    // SECURITY: Limit process creation to prevent Guest-to-Host DoS via resource exhaustion.
+    // Use atomic fetch_add to prevent TOCTOU race conditions.
+    if (m_active_processes->fetch_add(1) >= 64) {
+        m_active_processes->fetch_sub(1);
+        std::cerr << "[Horizon] Security limit reached: Cannot create more than 64 processes" << std::endl;
+        return nullptr;
+    }
+
+    KProcess* raw_process = nullptr;
+    try {
+        raw_process = new KProcess(m_next_process_id++, name);
+    } catch (...) {
+        m_active_processes->fetch_sub(1);
+        throw;
+    }
+
+    auto counter = m_active_processes;
+    std::shared_ptr<KProcess> process(raw_process, [counter](KProcess* p) {
+        delete p;
+        counter->fetch_sub(1);
+    });
+
     process->Initialize();
     return process;
 }
