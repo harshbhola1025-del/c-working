@@ -2,3 +2,7 @@
 **Vulnerability:** Unbounded thread creation in guest applications can exhaust host emulator resources (Memory/CPU), leading to a Denial of Service (DoS).
 **Learning:** Emulators are inherently boundary layers. Trusting guest applications to behave reasonably without enforcing limits directly opens the host system up to resource exhaustion attacks.
 **Prevention:** Always enforce hard limits on guest-allocated resources (threads, memory, handles) within the HLE/kernel translation layer.
+## 2024-09-14 - Guest-to-Host DoS via Unbounded Process Creation
+**Vulnerability:** Unbounded process creation in guest applications can exhaust host emulator resources (Memory/CPU), leading to a Denial of Service (DoS).
+**Learning:** Emulators are inherently boundary layers. Trusting guest applications to behave reasonably without enforcing limits directly opens the host system up to resource exhaustion attacks.
+**Prevention:** Always enforce hard limits on guest-allocated resources (processes, threads, memory, handles) within the HLE/kernel translation layer. Use atomic counters for resource tracking and limits, preventing TOCTOU race conditions by using atomic `fetch_add` to increment before checking the limit, and reverting with `fetch_sub` if the limit is exceeded. When tracking resources with `std::shared_ptr` custom deleters without causing use-after-free vulnerabilities, wrap the atomic tracking counter in a `std::shared_ptr<std::atomic<T>>` and capture it by value in the deleter so that the counter safely outlives the parent class instances.
