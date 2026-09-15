@@ -2,3 +2,7 @@
 **Vulnerability:** Unbounded thread creation in guest applications can exhaust host emulator resources (Memory/CPU), leading to a Denial of Service (DoS).
 **Learning:** Emulators are inherently boundary layers. Trusting guest applications to behave reasonably without enforcing limits directly opens the host system up to resource exhaustion attacks.
 **Prevention:** Always enforce hard limits on guest-allocated resources (threads, memory, handles) within the HLE/kernel translation layer.
+## 2024-07-02 - Guest-to-Host DoS via Use-After-Free and TOCTOU in Resource Tracking
+**Vulnerability:** When enforcing limits on guest-allocated resources (e.g., processes) using atomic counters, a Time-of-Check to Time-of-Use (TOCTOU) race condition can occur if the check and increment are performed separately. Additionally, if the atomic counter is captured by reference in a custom deleter (e.g., for `std::shared_ptr`), a Use-After-Free vulnerability can happen if the process outlives the kernel.
+**Learning:** Atomic resource tracking must be atomic across check and allocation. Moreover, lifecycle management of the tracking counter itself must be robust against out-of-order destruction.
+**Prevention:** Use atomic `fetch_add` to increment before checking limits, reverting with `fetch_sub` if the limit is exceeded. For tracking resources managed by `std::shared_ptr` custom deleters, wrap the atomic counter in a `std::shared_ptr<std::atomic<T>>` and capture it by value in the deleter to ensure the counter safely outlives the parent class instances.
