@@ -11,7 +11,29 @@ void Horizon::Initialize() {
 }
 
 std::shared_ptr<KProcess> Horizon::CreateProcess(const std::string& name) {
-    auto process = std::make_shared<KProcess>(m_next_process_id++, name);
+    // SECURITY: Limit KProcess creation to prevent Guest-to-Host DoS via resource exhaustion.
+    // Use atomic fetch_add for TOCTOU prevention.
+    size_t active = m_active_processes->fetch_add(1);
+    if (active >= 64) {
+        m_active_processes->fetch_sub(1);
+        std::cerr << "[Horizon] Security limit reached: Cannot create more than 64 active processes." << std::endl;
+        return nullptr;
+    }
+
+    KProcess* raw_process = nullptr;
+    try {
+        raw_process = new KProcess(m_next_process_id++, name);
+    } catch (...) {
+        m_active_processes->fetch_sub(1);
+        throw;
+    }
+
+    auto active_procs = m_active_processes;
+    std::shared_ptr<KProcess> process(raw_process, [active_procs](KProcess* p) {
+        delete p;
+        active_procs->fetch_sub(1);
+    });
+
     process->Initialize();
     return process;
 }
