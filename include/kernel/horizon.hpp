@@ -3,6 +3,7 @@
 #include "kernel/kprocess.hpp"
 #include "kernel/svc_handler.hpp"
 #include <memory>
+#include <atomic>
 
 namespace Kernel {
 
@@ -24,6 +25,9 @@ private:
     uint64_t m_next_process_id = 1;
     SvcHandler m_svc_handler;
     // Lists of processes, handles, shared memory, scheduler state, etc.
+
+    static constexpr uint32_t MAX_PROCESSES = 256;
+    std::shared_ptr<std::atomic<uint32_t>> m_active_process_count;
 };
 
 } // namespace Kernel
