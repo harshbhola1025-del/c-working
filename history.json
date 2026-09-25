@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1790311481576,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311481555,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_plain.png"
+    }
+  },
+  {
+    "id": 1790311481541,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311481521,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1790311481505,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1790311481076,
+    "timestamp": "2026-09-25 04:44:41",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "/app/test_output/test_enc.png"
+    }
+  },
+  {
+    "id": 1790311444144,
+    "timestamp": "2026-09-25 04:44:04",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311444124,
+    "timestamp": "2026-09-25 04:44:04",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_plain.png"
+    }
+  },
+  {
+    "id": 1790311444110,
+    "timestamp": "2026-09-25 04:44:04",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311444090,
+    "timestamp": "2026-09-25 04:44:04",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1790311444073,
+    "timestamp": "2026-09-25 04:44:04",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1790311443620,
+    "timestamp": "2026-09-25 04:44:03",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "/app/test_output/test_enc.png"
+    }
+  },
+  {
+    "id": 1790311052239,
+    "timestamp": "2026-09-25 04:37:32",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311052220,
+    "timestamp": "2026-09-25 04:37:32",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_plain.png"
+    }
+  },
+  {
+    "id": 1790311052206,
+    "timestamp": "2026-09-25 04:37:32",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790311052185,
+    "timestamp": "2026-09-25 04:37:32",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "/app/test_output/test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1790311052168,
+    "timestamp": "2026-09-25 04:37:32",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1790311051597,
+    "timestamp": "2026-09-25 04:37:31",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "/app/test_output/test_enc.png"
+    }
+  },
+  {
+    "id": 1790310964535,
+    "timestamp": "2026-09-25 04:36:04",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790310964516,
+    "timestamp": "2026-09-25 04:36:04",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "/tmp/file_attachments/qr_project_final/final_package/test_output/test_plain.png"
+    }
+  },
+  {
+    "id": 1790310964502,
+    "timestamp": "2026-09-25 04:36:04",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1790310964482,
+    "timestamp": "2026-09-25 04:36:04",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "/tmp/file_attachments/qr_project_final/final_package/test_output/test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1790310964464,
+    "timestamp": "2026-09-25 04:36:04",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1790310963608,
+    "timestamp": "2026-09-25 04:36:03",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "/tmp/file_attachments/qr_project_final/final_package/test_output/test_enc.png"
+    }
+  },
+  {
+    "id": 1789788168377,
+    "timestamp": "2026-09-19 08:52:48",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789788168343,
+    "timestamp": "2026-09-19 08:52:48",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_plain.png"
+    }
+  },
+  {
+    "id": 1789788168308,
+    "timestamp": "2026-09-19 08:52:48",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789788168275,
+    "timestamp": "2026-09-19 08:52:48",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1789788168238,
+    "timestamp": "2026-09-19 08:52:48",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1789788167781,
+    "timestamp": "2026-09-19 08:52:47",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_enc.png"
+    }
+  },
+  {
+    "id": 1789788117198,
+    "timestamp": "2026-09-19 08:51:57",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789788117164,
+    "timestamp": "2026-09-19 08:51:57",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_plain.png"
+    }
+  },
+  {
+    "id": 1789788117130,
+    "timestamp": "2026-09-19 08:51:57",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789788117102,
+    "timestamp": "2026-09-19 08:51:57",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1789788117067,
+    "timestamp": "2026-09-19 08:51:57",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1789788116733,
+    "timestamp": "2026-09-19 08:51:56",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_enc.png"
+    }
+  },
+  {
+    "id": 1789787826729,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "scan",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789787826689,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "generate",
+    "content_type": "url",
+    "content": "https://github.com/google/antigravity",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_plain.png"
+    }
+  },
+  {
+    "id": 1789787826658,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {}
+  },
+  {
+    "id": 1789787826619,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Logo Embedded QR Test",
+    "encrypted": false,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_logo_qr.png"
+    }
+  },
+  {
+    "id": 1789787826579,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "scan",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {}
+  },
+  {
+    "id": 1789787826249,
+    "timestamp": "2026-09-19 08:47:06",
+    "action": "generate",
+    "content_type": "text",
+    "content": "Personal ID: 4819-2048-1120",
+    "encrypted": true,
+    "extra": {
+      "filename": "c:\\Users\\user\\.vscode\\.vscode\\qr_project_final\\final_package\\test_output\\test_enc.png"
+    }
+  }
+]
