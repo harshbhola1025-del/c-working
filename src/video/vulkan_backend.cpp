@@ -30,6 +30,11 @@ void VulkanBackend::Shutdown() {
 }
 
 void VulkanBackend::ProcessCommandList(const std::vector<uint32_t>& commands) {
+    // SECURITY: Limit command list size to prevent Guest-to-Host DoS via memory exhaustion.
+    if (commands.size() > 65536) {
+        std::cerr << "[Video] Security limit reached: Command list size exceeds maximum allowed" << std::endl;
+        return;
+    }
     // This is where the core GPU emulation happens.
     // The command list contains method headers and arguments (Maxwell3D engine methods).
     // We decode these to update our virtual GPU state.
